@@ -1,0 +1,27 @@
+[
+  {
+    "id": "50",
+    "json": "animation/zipper/50.json",
+    "banner": "preview/zipper/50.png"
+  },
+  {
+    "id": "51",
+    "json": "animation/zipper/51.json",
+    "banner": "preview/zipper/51.png"
+  },
+  {
+    "id": "52",
+    "json": "animation/zipper/52.json",
+    "banner": "preview/zipper/52.png"
+  },
+  {
+    "id": "53",
+    "json": "animation/zipper/53.json",
+    "banner": "preview/zipper/53.png"
+  },
+  {
+    "id": "54",
+    "json": "animation/zipper/54.json",
+    "banner": "preview/zipper/54.png"
+  }
+]

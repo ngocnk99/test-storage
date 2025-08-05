@@ -1,82 +1,27 @@
 [
   {
-    "id": "01",
-    "json": "row/01.json",
-    "banner": "preview/row/01.png"
+    "id": "1",
+    "json": "animation/row/1.json",
+    "banner": "preview/row/1.png"
   },
   {
-    "id": "02",
-    "json": "row/02.json",
-    "banner": "preview/row/02.png"
+    "id": "2",
+    "json": "animation/row/2.json",
+    "banner": "preview/row/2.png"
   },
   {
-    "id": "03",
-    "json": "row/03.json",
-    "banner": "preview/row/03.png"
+    "id": "3",
+    "json": "animation/row/3.json",
+    "banner": "preview/row/3.png"
   },
   {
-    "id": "04",
-    "json": "row/04.json",
-    "banner": "preview/row/04.png"
+    "id": "4",
+    "json": "animation/row/4.json",
+    "banner": "preview/row/4.png"
   },
   {
-    "id": "05",
-    "json": "row/05.json",
-    "banner": "preview/row/05.png"
-  },
-  {
-    "id": "06",
-    "json": "row/06.json",
-    "banner": "preview/row/06.png"
-  },
-  {
-    "id": "07",
-    "json": "row/07.json",
-    "banner": "preview/row/07.png"
-  },
-  {
-    "id": "08",
-    "json": "row/08.json",
-    "banner": "preview/row/08.png"
-  },
-  {
-    "id": "09",
-    "json": "row/09.json",
-    "banner": "preview/row/09.png"
-  },
-  {
-    "id": "10",
-    "json": "row/10.json",
-    "banner": "preview/row/10.png"
-  },
-  {
-    "id": "11",
-    "json": "row/11.json",
-    "banner": "preview/row/11.png"
-  },
-  {
-    "id": "12",
-    "json": "row/12.json",
-    "banner": "preview/row/12.png"
-  },
-  {
-    "id": "13",
-    "json": "row/13.json",
-    "banner": "preview/row/13.png"
-  },
-  {
-    "id": "14",
-    "json": "row/14.json",
-    "banner": "preview/row/14.png"
-  },
-  {
-    "id": "15",
-    "json": "row/15.json",
-    "banner": "preview/row/15.png"
-  },
-  {
-    "id": "16",
-    "json": "row/16.json",
-    "banner": "preview/row/16.png"
+    "id": "5",
+    "json": "animation/row/5.json",
+    "banner": "preview/row/5.png"
   }
 ]
