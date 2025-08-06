@@ -1,27 +1,262 @@
 [
   {
-    "id": "50",
-    "json": "animation/zipper/50.json",
-    "banner": "preview/zipper/50.png"
+    "id": "01",
+    "json": "zipper/01.json",
+    "banner": "preview/zipper/01.png"
   },
   {
+    "banner": "preview/zipper/51.png",
     "id": "51",
-    "json": "animation/zipper/51.json",
-    "banner": "preview/zipper/51.png"
+    "json": "zipper/51.json"
   },
   {
+    "banner": "preview/zipper/52.png",
     "id": "52",
-    "json": "animation/zipper/52.json",
-    "banner": "preview/zipper/52.png"
+    "json": "zipper/52.json"
   },
   {
-    "id": "53",
-    "json": "animation/zipper/53.json",
-    "banner": "preview/zipper/53.png"
+    "banner": "preview/zipper/44.png",
+    "id": "44",
+    "json": "zipper/44.json"
   },
   {
-    "id": "54",
-    "json": "animation/zipper/54.json",
-    "banner": "preview/zipper/54.png"
+    "banner": "preview/zipper/45.png",
+    "id": "45",
+    "json": "zipper/45.json"
+  },
+  {
+    "banner": "preview/zipper/46.png",
+    "id": "46",
+    "json": "zipper/46.json"
+  },
+  {
+    "banner": "preview/zipper/47.png",
+    "id": "47",
+    "json": "zipper/47.json"
+  },
+  {
+    "banner": "preview/zipper/48.png",
+    "id": "48",
+    "json": "zipper/48.json"
+  },
+  {
+    "banner": "preview/zipper/49.png",
+    "id": "49",
+    "json": "zipper/49.json"
+  },
+  {
+    "banner": "preview/zipper/50.png",
+    "id": "50",
+    "json": "zipper/50.json"
+  },
+  {
+    "banner": "preview/zipper/38.png",
+    "id": "38",
+    "json": "zipper/38.json"
+  },
+  {
+    "banner": "preview/zipper/33.png",
+    "id": "33",
+    "json": "zipper/33.json"
+  },
+  {
+    "banner": "preview/zipper/39.png",
+    "id": "39",
+    "json": "zipper/39.json"
+  },
+  {
+    "banner": "preview/zipper/40.png",
+    "id": "40",
+    "json": "zipper/40.json"
+  },
+  {
+    "banner": "preview/zipper/41.png",
+    "id": "41",
+    "json": "zipper/41.json"
+  },
+  {
+    "banner": "preview/zipper/42.png",
+    "id": "42",
+    "json": "zipper/42.json"
+  },
+  {
+    "banner": "preview/zipper/43.png",
+    "id": "43",
+    "json": "zipper/43.json"
+  },
+  {
+    "banner": "preview/zipper/34.png",
+    "id": "34",
+    "json": "zipper/34.json"
+  },
+  {
+    "banner": "preview/zipper/35.png",
+    "id": "35",
+    "json": "zipper/35.json"
+  },
+  {
+    "banner": "preview/zipper/36.png",
+    "id": "36",
+    "json": "zipper/36.json"
+  },
+  {
+    "banner": "preview/zipper/37.png",
+    "id": "37",
+    "json": "zipper/37.json"
+  },
+  {
+    "banner": "preview/zipper/29.png",
+    "id": "29",
+    "json": "zipper/29.json"
+  },
+  {
+    "banner": "preview/zipper/30.png",
+    "id": "30",
+    "json": "zipper/30.json"
+  },
+  {
+    "banner": "preview/zipper/31.png",
+    "id": "31",
+    "json": "zipper/31.json"
+  },
+  {
+    "banner": "preview/zipper/32.png",
+    "id": "32",
+    "json": "zipper/32.json"
+  },
+  {
+    "id": "02",
+    "json": "zipper/02.json",
+    "banner": "preview/zipper/02.png"
+  },
+  {
+    "id": "03",
+    "json": "zipper/03.json",
+    "banner": "preview/zipper/03.png"
+  },
+  {
+    "id": "04",
+    "json": "zipper/04.json",
+    "banner": "preview/zipper/04.png"
+  },
+  {
+    "id": "05",
+    "json": "zipper/05.json",
+    "banner": "preview/zipper/05.png"
+  },
+  {
+    "id": "06",
+    "json": "zipper/06.json",
+    "banner": "preview/zipper/06.png"
+  },
+  {
+    "id": "07",
+    "json": "zipper/07.json",
+    "banner": "preview/zipper/07.png"
+  },
+  {
+    "id": "08",
+    "json": "zipper/08.json",
+    "banner": "preview/zipper/08.png"
+  },
+  {
+    "id": "09",
+    "json": "zipper/09.json",
+    "banner": "preview/zipper/09.png"
+  },
+  {
+    "id": "10",
+    "json": "zipper/10.json",
+    "banner": "preview/zipper/10.png"
+  },
+  {
+    "id": "11",
+    "json": "zipper/11.json",
+    "banner": "preview/zipper/11.png"
+  },
+  {
+    "id": "12",
+    "json": "zipper/12.json",
+    "banner": "preview/zipper/12.png"
+  },
+  {
+    "id": "13",
+    "json": "zipper/13.json",
+    "banner": "preview/zipper/13.png"
+  },
+  {
+    "id": "14",
+    "json": "zipper/14.json",
+    "banner": "preview/zipper/14.png"
+  },
+  {
+    "id": "15",
+    "json": "zipper/15.json",
+    "banner": "preview/zipper/15.png"
+  },
+  {
+    "id": "16",
+    "json": "zipper/16.json",
+    "banner": "preview/zipper/16.png"
+  },
+  {
+    "id": "17",
+    "json": "zipper/17.json",
+    "banner": "preview/zipper/17.png"
+  },
+  {
+    "id": "18",
+    "json": "zipper/18.json",
+    "banner": "preview/zipper/18.png"
+  },
+  {
+    "id": "19",
+    "json": "zipper/19.json",
+    "banner": "preview/zipper/19.png"
+  },
+  {
+    "id": "20",
+    "json": "zipper/20.json",
+    "banner": "preview/zipper/20.png"
+  },
+  {
+    "id": "21",
+    "json": "zipper/21.json",
+    "banner": "preview/zipper/21.png"
+  },
+  {
+    "id": "22",
+    "json": "zipper/22.json",
+    "banner": "preview/zipper/22.png"
+  },
+  {
+    "id": "23",
+    "json": "zipper/23.json",
+    "banner": "preview/zipper/23.png"
+  },
+  {
+    "id": "24",
+    "json": "zipper/24.json",
+    "banner": "preview/zipper/24.png"
+  },
+  {
+    "id": "25",
+    "json": "zipper/25.json",
+    "banner": "preview/zipper/25.png"
+  },
+  {
+    "id": "26",
+    "json": "zipper/26.json",
+    "banner": "preview/zipper/26.png"
+  },
+  {
+    "id": "27",
+    "json": "zipper/27.json",
+    "banner": "preview/zipper/27.png"
+  },
+  {
+    "id": "28",
+    "json": "zipper/28.json",
+    "banner": "preview/zipper/28.png"
   }
 ]
